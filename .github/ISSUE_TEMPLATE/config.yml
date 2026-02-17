@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 NEC 2023 Documentation
+    url: https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=70
+    about: Official NEC 2023 documentation from NFPA
+  - name: 🔥 NFPA 780-2020 Documentation
+    url: https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=780
+    about: Official NFPA 780 Lightning Protection standard
+  - name: 💬 General Questions
+    url: https://github.com/honestabel/NECandMeIssues/discussions
+    about: Ask questions and discuss with the community (if discussions are enabled)

@@ -1,0 +1,126 @@
+name: ⚡ NEC Calculation Error
+description: Report an incorrect calculation or NEC compliance issue
+title: "[Calculation]: "
+labels: ["calculation-error", "NEC-2023", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## ⚠️ Important: Calculation Error Report
+
+        Use this template to report calculation errors, incorrect NEC formulas, or compliance issues.
+        Our engineering team will review and verify against NEC 2023 standards.
+
+  - type: dropdown
+    id: calculator
+    attributes:
+      label: Calculator
+      description: Which calculator has the incorrect calculation?
+      options:
+        - Voltage Drop Calculator
+        - Wire Sizing & Ampacity
+        - Transformer Sizing
+        - Lightning Protection (NFPA 780)
+        - Breaker/Fuse Sizing
+        - Load Calculation (Residential)
+        - Panel Capacity Check
+        - Conduit Fill
+        - Box Fill
+    validations:
+      required: true
+
+  - type: textarea
+    id: input-values
+    attributes:
+      label: Input Values
+      description: What values did you enter into the calculator?
+      placeholder: |
+        Voltage: 480V
+        Current: 200A
+        Distance: 300ft
+        Wire Size: 4/0 AWG
+        Material: Copper
+    validations:
+      required: true
+
+  - type: textarea
+    id: app-result
+    attributes:
+      label: App's Calculated Result
+      description: What result did the app give you?
+      placeholder: "App calculated: 6.5V drop (1.35%)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: Expected/Correct Result
+      description: What should the result be? (Include your manual calculation if possible)
+      placeholder: |
+        Expected: 7.2V drop (1.5%)
+
+        Manual calculation:
+        VD = 2 × K × I × L / CM
+        VD = 2 × 12.9 × 200 × 300 / 211,600
+        VD = 7.32V
+    validations:
+      required: true
+
+  - type: textarea
+    id: nec-reference
+    attributes:
+      label: NEC Reference
+      description: What NEC article, table, or section applies to this calculation?
+      placeholder: |
+        NEC 2023 Article 210.19(A)(1)
+        NEC Chapter 9, Table 8
+    validations:
+      required: false
+
+  - type: textarea
+    id: engineering-basis
+    attributes:
+      label: Engineering Basis
+      description: Explain why you believe the calculation is incorrect
+      placeholder: |
+        The app appears to be using the wrong resistance value for 4/0 copper.
+        Per NEC Table 8, DC resistance at 75°C should be 0.063 ohms/1000ft,
+        but the result suggests it's using a different value.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact Severity
+      description: How severe is this calculation error?
+      options:
+        - Critical - Results in NEC code violation
+        - High - Significant safety or cost impact
+        - Medium - Noticeable discrepancy but within safety margins
+        - Low - Minor rounding or display issue
+    validations:
+      required: true
+
+  - type: textarea
+    id: professional-context
+    attributes:
+      label: Professional Context (Optional)
+      description: Are you a PE, EIT, licensed electrician, or other professional? Any project context?
+      placeholder: |
+        Licensed electrician, 15 years commercial work
+        OR
+        Electrical Engineer (PE), reviewing calculations for permit submission
+
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Verification Checklist
+      options:
+        - label: I have verified my manual calculation is correct
+          required: true
+        - label: I have checked the NEC 2023 reference cited by the app
+          required: true
+        - label: I understand this will be reviewed by an engineering team
+          required: true

@@ -1,0 +1,114 @@
+name: ✨ Feature Request
+description: Suggest a new feature or calculator for NEC and ME
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a new feature! We're always looking to add more professional tools.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Category
+      description: What type of feature are you requesting?
+      options:
+        - New Calculator/Tool
+        - Existing Calculator Enhancement
+        - PDF Export Improvement
+        - User Interface/UX
+        - Data/Tables Update
+        - Performance Improvement
+        - Accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem/Need
+      description: What problem does this feature solve? What need does it address?
+      placeholder: |
+        As an electrician/engineer, I often need to...
+        Currently, I have to manually calculate...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature you'd like to see
+      placeholder: "I would like the app to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: nec-reference
+    attributes:
+      label: NEC/NFPA Reference
+      description: If applicable, what NEC article or standard applies to this feature?
+      placeholder: |
+        NEC 2023 Article 430 - Motors
+        NFPA 70E - Arc Flash Calculations
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Professional Use Case
+      description: How would you use this feature in the field?
+      placeholder: |
+        Example: "When sizing motor circuits, I need to calculate..."
+        Example: "For permit applications, I need to generate..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority/Impact
+      description: How important is this feature to your work?
+      options:
+        - Critical - Need this for professional work
+        - High - Would significantly improve workflow
+        - Medium - Nice to have enhancement
+        - Low - Minor quality of life improvement
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: What alternatives or workarounds do you currently use?
+      placeholder: |
+        Currently I use: Excel spreadsheet / Online calculator / Manual calculation
+        The downside is: Takes too long / Not portable / Prone to errors
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples/References
+      description: Are there other apps, tools, or resources that implement something similar?
+      placeholder: "Tool XYZ has a similar feature that..."
+
+  - type: input
+    id: professional-role
+    attributes:
+      label: Professional Role (Optional)
+      description: What's your role? (helps us prioritize features)
+      placeholder: "Licensed Electrician / PE / EIT / Contractor / Inspector"
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Submission Checklist
+      options:
+        - label: I have searched existing feature requests to avoid duplicates
+          required: true
+        - label: This feature aligns with professional electrical engineering work
+          required: true
+        - label: I have provided enough detail for the development team to understand the request
+          required: true
