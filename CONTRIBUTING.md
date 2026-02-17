@@ -46,4 +46,4 @@ Thank you for contributing! This document provides guidelines for our public iss
 - Cite NEC/NFPA references
 - Prioritize safety and code compliance
 
-Built by electricians, for electricians.
+Developed by an EIT for electrical professionals.

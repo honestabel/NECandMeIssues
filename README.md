@@ -157,6 +157,6 @@ Copyright © 2026 NEC and ME. All rights reserved.
 
 ---
 
-**Built by electricians, for electricians. Professional tools for professional work.**
+**Professional engineering tools for electrical professionals.**
 
 *NEC and ME - Don't leave home without it.*
